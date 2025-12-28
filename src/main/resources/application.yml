@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: ai-avatar-healing
+  profiles:
+    active: dev
+
+server:
+  port: 80

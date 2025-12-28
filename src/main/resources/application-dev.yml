@@ -1,0 +1,15 @@
+spring:
+  ai:
+    dashscope:
+      api-key: your api key
+      chat:
+        options:
+          model: qwen-plus-2025-07-14
+      audio:
+        synthesis:
+          options:
+            model: cosyvoice-v3
+
+logging:
+  level:
+    root: warn
