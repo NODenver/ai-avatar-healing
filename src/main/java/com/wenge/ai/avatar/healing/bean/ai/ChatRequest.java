@@ -1,6 +1,9 @@
 package com.wenge.ai.avatar.healing.bean.ai;
 
 import lombok.Data;
+import org.springframework.web.multipart.MultipartFile;
+
+import java.io.File;
 
 /**
  * <p>
@@ -20,4 +23,6 @@ public class ChatRequest {
     private Long userId;
 
     private String message;
+
+    private MultipartFile file;
 }

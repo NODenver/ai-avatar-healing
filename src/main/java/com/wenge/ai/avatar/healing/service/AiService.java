@@ -29,4 +29,12 @@ public interface AiService {
      * @return 回复
      */
     Flux<String> stream(ChatRequest chatRequest);
+
+    /**
+     * 聊天
+     *
+     * @param chatRequest 消息
+     * @return 回复
+     */
+    byte[] chatVoice(ChatRequest chatRequest);
 }

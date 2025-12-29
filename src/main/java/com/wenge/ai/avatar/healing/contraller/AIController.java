@@ -34,4 +34,9 @@ public class AIController {
     public Flux<String> stream(@RequestBody ChatRequest chatRequest) {
         return aiService.stream(chatRequest);
     }
+
+    @PostMapping("/chatVoice")
+    public byte[] chatVoice(ChatRequest chatRequest) {
+        return aiService.chatVoice(chatRequest);
+    }
 }

@@ -9,6 +9,9 @@ spring:
         synthesis:
           options:
             model: cosyvoice-v3
+        transcription:
+          options:
+            model: paraformer-v1
 
 logging:
   level:
